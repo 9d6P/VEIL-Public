@@ -4,21 +4,27 @@
 
 <p align="center">
   <strong>Live chat translation, drop alerts and custom crosshairs</strong><br>
-  Windows x64 · v4.0.1g preview
+  Windows x64 · <a href="https://github.com/9d6P/VEIL-Public/releases/tag/v4.0.1h">4.0.1h pre-release</a> · 26 December 2026
 </p>
 
 <p align="center">
-  <a href="#quick-start"><strong>Quick start</strong></a> · <a href="#live-chat"><strong>Live chat</strong></a> · <a href="#crosshair-studio"><strong>Crosshair Studio</strong></a> · <a href="#eye-of-veil"><strong>Eye of VEIL</strong></a>
-</p>
-
-<p align="center">
-  <sub>This page previews VEIL. Public downloads are not available here yet.</sub>
+  <a href="https://github.com/9d6P/VEIL-Public/releases/download/v4.0.1h/VEIL-4.0.1h-Public.zip"><img src="images/download-public-hd.png" width="40%" alt="Download Public"></a><br>
+  <sub>82.9 MB · Windows x64 · <a href="https://github.com/9d6P/VEIL-Public/releases/tag/v4.0.1h">Release notes and checksum</a></sub>
 </p>
 
 <p align="center">
   <strong>Requires Windows x64</strong> · Extract the full ZIP into a writable folder. PaddleOCR is included.<br>
   <sub>Optional · <a href="https://ffmpeg.org/download.html">FFmpeg for video</a> · <a href="https://translatelocally.com/downloads/">translateLocally Compat</a> · <a href="https://tesseract-ocr.github.io/tessdoc/Installation.html">Tesseract OCR</a> · Language packs in Settings → Languages</sub>
 </p>
+
+## New in 4.0.1h
+
+- **Crosshair Studio** draws reticles 30% larger at the same scale. Adjust **Boldness** under Opacity. Favourites appear first and Mouse 1 requires confirmation.
+- **Detection → Performance Mode** reduces background work during play. Uncertain chat headers get extra confirmation.
+- **Advanced → More Tools** lets you drop a screenshot to test local translation, export settings, reset one tab or enable startup update checks. Keep backups private because they can include names and folder paths.
+- **Updates** open the matching ZIP in your browser after backing up settings. Quit VEIL and extract into the same folder to keep tutorial progress. A fresh folder starts setup.
+
+[![Settings recovery and local screenshot translation](images/advanced-tools.png)](images/advanced-tools.png)
 
 ## Quick start
 
@@ -130,7 +136,7 @@ Review local moderation rankings and flagged terms. Switch to **Activity** for p
 ## Desktop and privacy
 
 - **System tray** — Double-click to restore your last window. Right-click to pause capture, toggle the crosshair, mute alerts, open Settings or quit.
-- **Diagnostics** — Adjust scan timing in **Detection**. Compare CPU and GPU recognition and record local diagnostics in **Advanced**.
+- **Diagnostics** — Adjust scan timing in [Detection](images/detection.png). Compare CPU and GPU recognition and record local diagnostics in **Advanced**.
 - **Privacy** — Local translation keeps chat on your PC. Gemini and Hybrid can send chat to Google. Remove private chat and player names from bug reports.
 
 <details>
